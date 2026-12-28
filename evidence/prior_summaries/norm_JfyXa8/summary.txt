@@ -1,0 +1,83 @@
+run_26.txt
+  Z norm: 1.936507e+14
+  H norm: 7.952930e+15
+  Total:  7.955288e+15
+  B2:     6.267339e+14
+  Ratio:  12.693246
+  FAIL: thrc_combine()
+run_6.txt
+  Z norm: 2.001127e+14
+  H norm: 7.973481e+15
+  Total:  7.975992e+15
+  B2:     6.267339e+14
+  Ratio:  12.726281
+  FAIL: thrc_combine()
+run_62.txt
+  Z norm: 1.955074e+14
+  H norm: 8.147443e+15
+  Total:  8.149788e+15
+  B2:     6.267339e+14
+  Ratio:  13.003586
+  FAIL: thrc_combine()
+run_68.txt
+  Z norm: 1.988166e+14
+  H norm: 7.841440e+15
+  Total:  7.843960e+15
+  B2:     6.267339e+14
+  Ratio:  12.515615
+  FAIL: thrc_combine()
+run_72.txt
+  Z norm: 1.994964e+14
+  H norm: 7.994418e+15
+  Total:  7.996907e+15
+  B2:     6.267339e+14
+  Ratio:  12.759653
+  FAIL: thrc_combine()
+
+===== Norm Summary =====
+
+PASS: 95
+  Z norm:
+    Min:  1.907120e+14
+    Mean: 1.990331e+14
+    Max:  2.099383e+14
+  H norm:
+    Min:  2.165843e+14
+    Mean: 2.239999e+14
+    Max:  2.324759e+14
+  Total:
+    Min:  2.924481e+14
+    Mean: 2.996688e+14
+    Max:  3.111372e+14
+  B2:
+    Min:  6.267339e+14
+    Mean: 6.267339e+14
+    Max:  6.267339e+14
+  Ratio:
+    Min:  4.666225e-01
+    Mean: 4.781436e-01
+    Max:  4.964423e-01
+
+FAIL: 5
+  Z norm:
+    Min:  1.936507e+14
+    Mean: 1.975168e+14
+    Max:  2.001127e+14
+  H norm:
+    Min:  7.841440e+15
+    Mean: 7.981942e+15
+    Max:  8.147443e+15
+  Total:
+    Min:  7.843960e+15
+    Mean: 7.984387e+15
+    Max:  8.149788e+15
+  B2:
+    Min:  6.267339e+14
+    Mean: 6.267339e+14
+    Max:  6.267339e+14
+  Ratio:
+    Min:  1.251561e+01
+    Mean: 1.273968e+01
+    Max:  1.300359e+01
+
+Missing records: 0

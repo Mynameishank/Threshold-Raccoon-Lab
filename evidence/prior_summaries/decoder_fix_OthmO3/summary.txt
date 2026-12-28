@@ -1,0 +1,23 @@
+Total tests: 150
+PRE
+  PASS: 144
+  FAIL: 0
+  SKIP: 6
+  MISSING: 0
+DECODE
+  PASS: 121
+  FAIL: 23
+  SKIP: 6
+  MISSING: 0
+POST
+  PASS: 121
+  FAIL: 0
+  SKIP: 29
+  MISSING: 0
+
+Combine failures: 6
+
+Combined results:
+PASS / PASS / PASS : 121
+SKIP / SKIP / SKIP : 6
+PASS / FAIL / SKIP : 23

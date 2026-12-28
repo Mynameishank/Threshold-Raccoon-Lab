@@ -1,0 +1,27 @@
+[SIZ]	T	 =        2
+[SIZ]	N	 =        3
+[CLK]	thrc_keygen(3)	   0.155 ms	   0.373 Mcyc
+SER vk = 3856
+DES vk = 3856
+SER sk = 37956
+DES sk = 37956
+[CLK]	thrc_sign_1(3)	   5.368 ms	  12.983 Mcyc
+SER ctrb_1 = 37728
+DES ctrb_1 = 37728
+[CLK]	thrc_sign_2(3)	   0.092 ms	   0.223 Mcyc
+SER ctrb_2 = 47184
+DES ctrb_2 = 47184
+[CLK]	thrc_sign_3(3)	   0.264 ms	   0.639 Mcyc
+SER ctrb_3 = 37632
+DES ctrb_3 = 37632
+[CLK]	thrc_combine(1)	   0.244 ms	   0.590 Mcyc
+SER sig = 12688
+thrc_decode_sig: 12688 (12688)
+Verify OK.
+[CLK]	thrc_verify(1)	   0.249 ms	   0.600 Mcyc
+[SIZ]	|vk|	 =     3856
+[SIZ]	|sk|	 =    37956
+[SIZ]	|sk|/N	 =    12652
+[SIZ]	|sig|	 =    12688
+[SIZ]	|ctrb|	 =    37728 +    47184 +    37632	=    122544
+[SIZ]	|ctrb|/T =    12576 +    15728 +    12544	=     40848

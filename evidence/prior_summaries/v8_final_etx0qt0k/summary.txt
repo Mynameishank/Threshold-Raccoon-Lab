@@ -1,0 +1,22 @@
+2_2_3: PASS=60 FAIL=0
+3_2_3: PASS=60 FAIL=0
+4_4_4: PASS=60 FAIL=0
+16_16_16: PASS=60 FAIL=0
+64_64_64: PASS=60 FAIL=0
+
+===== V8 Final Summary =====
+Total: 300
+PASS: 300
+FAIL: 0
+Combine FAIL: 0
+Decode FAIL: 0
+Post FAIL: 0
+R3 abnormal: 0
+Range missing: 0
+truncated PASS: 300
+truncated FAIL: 0
+truncated missing: 0
+short PASS: 300
+short FAIL: 0
+short missing: 0
+Success rate: 100.00%

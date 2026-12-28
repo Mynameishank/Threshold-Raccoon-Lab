@@ -1,0 +1,32 @@
+
+Failure: run_63.txt
+pk negative: 0 out-of-range: 0
+r1 negative: 0 out-of-range: 0
+r2 negative: 0 out-of-range: 0
+r3 negative: 1 out-of-range: 0
+NORM z=2.029260445e+14 h=7.934629376e+15 total=7.937223841e+15 B2=6.267338962e+14 ratio=12.664424071
+FAIL: thrc_combine()
+
+Failure: run_64.txt
+pk negative: 0 out-of-range: 0
+r1 negative: 0 out-of-range: 0
+r2 negative: 0 out-of-range: 0
+r3 negative: 1 out-of-range: 0
+NORM z=1.961082827e+14 h=8.094283346e+15 total=8.096658653e+15 B2=6.267338962e+14 ratio=12.918814032
+FAIL: thrc_combine()
+
+===== Range Summary =====
+
+ PASS : 98
+pk abnormal runs: 0
+r1 abnormal runs: 0
+r2 abnormal runs: 0
+r3 abnormal runs: 0
+
+ FAIL : 2
+pk abnormal runs: 0
+r1 abnormal runs: 0
+r2 abnormal runs: 0
+r3 abnormal runs: 2
+
+Missing records: 0

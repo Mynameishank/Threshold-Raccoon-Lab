@@ -1,0 +1,212 @@
+Main KeyGen: PASS (2-of-3)
+Public key fingerprint: 959e9bd699545f81fe2b703aa74dd0edcbe78af32b3ff96d906c5447a442779a
+
+[A+B] Run 1/10
+Verify: PASS | Signature: 12682 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 2/10
+Verify: PASS | Signature: 12694 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 3/10
+Verify: PASS | Signature: 12701 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 4/10
+Verify: PASS | Signature: 12691 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 5/10
+Verify: PASS | Signature: 12689 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 6/10
+Verify: PASS | Signature: 12686 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 7/10
+Verify: PASS | Signature: 12704 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 8/10
+Verify: PASS | Signature: 12683 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 9/10
+Verify: PASS | Signature: 12701 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B] Run 10/10
+Verify: PASS | Signature: 12705 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+GROUP A+B: 10/10 PASS
+
+[A+C] Run 1/10
+Verify: PASS | Signature: 12686 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 2/10
+Verify: PASS | Signature: 12701 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 3/10
+Verify: PASS | Signature: 12678 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 4/10
+Verify: PASS | Signature: 12701 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 5/10
+Verify: PASS | Signature: 12691 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 6/10
+Verify: PASS | Signature: 12697 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 7/10
+Verify: PASS | Signature: 12698 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 8/10
+Verify: PASS | Signature: 12693 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 9/10
+Verify: PASS | Signature: 12685 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+C] Run 10/10
+Verify: PASS | Signature: 12705 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+GROUP A+C: 10/10 PASS
+
+[B+C] Run 1/10
+Verify: PASS | Signature: 12678 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 2/10
+Verify: PASS | Signature: 12695 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 3/10
+Verify: PASS | Signature: 12684 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 4/10
+Verify: PASS | Signature: 12698 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 5/10
+Verify: PASS | Signature: 12686 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 6/10
+Verify: PASS | Signature: 12685 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 7/10
+Verify: PASS | Signature: 12701 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 8/10
+Verify: PASS | Signature: 12686 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 9/10
+Verify: PASS | Signature: 12681 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[B+C] Run 10/10
+Verify: PASS | Signature: 12708 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+GROUP B+C: 10/10 PASS
+
+[A+B+C] Run 1/10
+Verify: PASS | Signature: 12696 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 2/10
+Verify: PASS | Signature: 12676 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 3/10
+Verify: PASS | Signature: 12690 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 4/10
+Verify: PASS | Signature: 12686 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 5/10
+Verify: PASS | Signature: 12680 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 6/10
+Verify: PASS | Signature: 12684 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 7/10
+Verify: PASS | Signature: 12687 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 8/10
+Verify: PASS | Signature: 12690 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 9/10
+Verify: PASS | Signature: 12697 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+
+[A+B+C] Run 10/10
+Verify: PASS | Signature: 12697 bytes
+NEG message=PASS signature=PASS wrong_key=PASS
+RESULT: PASS
+GROUP A+B+C: 10/10 PASS
+
+===== Same Key Summary =====
+Main signing keys generated: 1
+Total tests: 40
+PASS: 40
+FAIL: 0

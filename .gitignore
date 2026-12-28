@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.o
+*.a
+/ec24-thrc/xtest
+/ec24-thrc/lab/xtest_samekey
+/results/gui/
+/results/formal_*/
+.env
+*.pem
+*.key

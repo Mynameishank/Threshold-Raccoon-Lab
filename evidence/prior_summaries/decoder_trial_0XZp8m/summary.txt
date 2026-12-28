@@ -1,0 +1,12 @@
+combine PASS: 28
+combine FAIL: 2
+combine SKIP: 0
+pre PASS: 28
+pre FAIL: 0
+pre SKIP: 2
+decode PASS: 28
+decode FAIL: 0
+decode SKIP: 2
+post PASS: 28
+post FAIL: 0
+post SKIP: 2

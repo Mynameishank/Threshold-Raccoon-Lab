@@ -1,0 +1,12 @@
+===== R3 Pair Summary =====
+Total tests: 150
+Old PASS: 149
+Old FAIL: 1
+New PASS: 150
+New FAIL: 0
+Abnormal coefficient runs: 1
+Residue mismatch runs: 1
+Normalized roundtrip failure: 0
+Fixed by normalization: 1
+Regression: 0
+Missing: 0

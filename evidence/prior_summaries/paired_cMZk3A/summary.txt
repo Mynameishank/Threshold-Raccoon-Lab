@@ -1,0 +1,18 @@
+Total tests: 150
+Combine rejected: 8
+Unexpected pre failure: 0
+Valid signatures: 142
+Old decoder PASS: 127
+Old decoder FAIL: 15
+New decoder PASS: 142
+New decoder FAIL: 0
+Fixed by patch: 15
+Regression: 0
+truncated PASS: 142
+truncated FAIL: 0
+truncated MISSING: 0
+short PASS: 142
+short FAIL: 0
+short MISSING: 0
+Old success rate: 89.44%
+New success rate: 100.00%

@@ -1,0 +1,11 @@
+version,config,tests,passed,failed,success_percent,missing_timing_successes
+Original,2/2/3,30,23,7,76.6667,0
+Fixed,2/2/3,30,30,0,100.0,0
+Original,3/2/3,30,29,1,96.6667,0
+Fixed,3/2/3,30,30,0,100.0,0
+Original,4/4/4,30,25,5,83.3333,0
+Fixed,4/4/4,30,30,0,100.0,0
+Original,16/16/16,30,24,6,80.0,0
+Fixed,16/16/16,30,30,0,100.0,0
+Original,64/64/64,30,26,4,86.6667,0
+Fixed,64/64/64,30,30,0,100.0,0

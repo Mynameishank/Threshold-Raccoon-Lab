@@ -1,0 +1,39 @@
+[SIZ]	T	 =       16
+[SIZ]	N	 =       16
+[CLK]	thrc_keygen(16)	   0.100 ms	   0.242 Mcyc
+RANGE pk neg=0 high=0
+SER vk = 3856
+DES vk = 3856
+SER sk = 209088
+DES sk = 209088
+[CLK]	thrc_sign_1(16)	   5.140 ms	  12.434 Mcyc
+RANGE r1 neg=0 high=0
+SER ctrb_1 = 201216
+DES ctrb_1 = 201216
+[CLK]	thrc_sign_2(16)	   0.437 ms	   1.057 Mcyc
+RANGE r2 neg=0 high=0
+SER ctrb_2 = 254976
+DES ctrb_2 = 254976
+[CLK]	thrc_sign_3(16)	   1.392 ms	   3.366 Mcyc
+RANGE r3 neg=0 high=0
+SER ctrb_3 = 200704
+DES ctrb_3 = 200704
+[CLK]	thrc_combine(1)	   0.238 ms	   0.576 Mcyc
+DIAG combine=PASS
+DIAG pre=PASS
+SER sig = 12687
+PAIR old=PASS
+NEG truncated=PASS
+NEG short=PASS
+thrc_decode_sig: 12687 (12687)
+DIAG decode=PASS
+DIAG post=PASS
+Verify OK.
+[CLK]	thrc_verify(1)	   0.212 ms	   0.513 Mcyc
+[SIZ]	|vk|	 =     3856
+[SIZ]	|sk|	 =   209088
+[SIZ]	|sk|/N	 =    13068
+[SIZ]	|sig|	 =    12687
+[SIZ]	|ctrb|	 =   201216 +   254976 +   200704	=    656896
+[SIZ]	|ctrb|/T =    12576 +    15936 +    12544	=     41056
+EXIT code=0
